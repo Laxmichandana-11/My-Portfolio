@@ -6,12 +6,12 @@ A lightweight, responsive portfolio built with plain HTML and CSS. There is no b
 
 Open `index.html` in any modern browser.
 
-## Deploy with GitHub Pages
+## Deploy with Render
 
-1. In the repository, open **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select the `main` branch and `/(root)` folder, then save.
-4. GitHub Pages will publish the site and show its URL in **Settings → Pages**. Future pushes to `main` will update the site.
+1. In the [Render Dashboard](https://dashboard.render.com/), choose **New → Static Site** and connect this repository.
+2. Select the `main` branch.
+3. Leave **Build Command** empty and set **Publish Directory** to `.` (the repository root).
+4. Choose **Create Static Site**. Render will provide an `onrender.com` URL and redeploy future pushes to `main`.
 
 ## Before sharing
 
