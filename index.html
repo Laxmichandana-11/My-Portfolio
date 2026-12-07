@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Lakshmi Chandana Yanamandra — AI and Data Science student building thoughtful, practical technology.">
+  <meta name="description" content="Lakshmi Chandana Yanamandra — final-year Computer Science Engineering (Data Science) student building software and data-driven projects.">
   <meta name="theme-color" content="#f6f4ef">
   <title>Lakshmi Chandana Yanamandra — Portfolio</title>
   <style>
@@ -125,7 +125,7 @@
       font-size: .83rem;
     }
     .detail span { color: var(--muted); }
-    .detail strong { text-align: right; font-weight: 650; }
+    .detail strong { overflow-wrap: anywhere; text-align: right; font-weight: 650; }
 
     section { padding-block: 66px; border-top: 1px solid var(--line); }
     .section-heading {
@@ -150,6 +150,8 @@
     }
     .about-copy p { margin: 0; }
     .skills { display: flex; flex-wrap: wrap; gap: 9px; }
+    .skill-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .skill-group { padding: 19px; border: 1px solid var(--line); background: var(--surface); }
     .skill {
       padding: 7px 12px;
       border: 1px solid var(--line);
@@ -165,6 +167,7 @@
       background: var(--surface);
     }
     .card h3 { margin: 8px 0 10px; font: 400 1.45rem/1.22 var(--serif); }
+    .skill-group h3 { margin: 0 0 12px; color: var(--accent); font: 750 .74rem/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; }
     .card p { margin-bottom: 0; color: var(--muted); font-size: .94rem; }
     .project-type { color: var(--accent); font-size: .72rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
     .tagrow { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 17px; }
@@ -176,6 +179,10 @@
     .timeline h3 { margin: 0; font-size: 1.2rem; }
     .timeline p { margin: 0; }
     .timeline-label { display: block; margin-bottom: 5px; color: var(--accent); font-size: .7rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    #certifications .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #certifications .timeline .card { display: block; }
+    #certifications .timeline h3 { margin: 8px 0 0; }
+    #certifications .timeline p { margin-top: 8px; }
     .contact-card { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
     .contact-card p { margin: 0; color: var(--muted); }
     .contact-links { display: flex; flex-wrap: wrap; gap: 18px; font-weight: 700; }
@@ -188,6 +195,8 @@
       .hero { grid-template-columns: 1fr; min-height: auto; gap: 35px; padding-block: 68px 58px; }
       .profile { max-width: 440px; }
       .section-heading { grid-template-columns: 1fr; gap: 10px; }
+      .skill-groups { grid-template-columns: 1fr; }
+      #certifications .timeline { grid-template-columns: 1fr; }
       .project-grid { grid-template-columns: 1fr; }
       .contact-card { align-items: flex-start; flex-direction: column; }
     }
@@ -224,9 +233,9 @@
   <main id="top">
     <div class="wrap hero">
       <div>
-        <div class="eyebrow">AI &amp; Data Science · Student Developer</div>
+        <div class="eyebrow">Computer Science Engineering · Data Science</div>
         <h1>Hi, I’m <span>Lakshmi Chandana.</span></h1>
-        <p class="lead">I’m a B.Tech student in Artificial Intelligence and Data Science, interested in building practical technology through AI, data analytics and software development. I enjoy learning by making things that solve real problems.</p>
+        <p class="lead">I’m a final-year B.Tech student in Computer Science Engineering (Data Science) at Centurion University of Technology and Management. I enjoy building web applications, REST APIs and data-driven tools.</p>
         <div class="actions">
           <a class="button primary" href="#projects">Selected work</a>
           <a class="button secondary" href="https://github.com/Laxmichandana-11" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
@@ -236,10 +245,10 @@
       <aside class="profile" aria-label="A little about me">
         <div class="monogram" aria-hidden="true">LC</div>
         <h2>Lakshmi Chandana Yanamandra</h2>
-        <p>B.Tech · Artificial Intelligence &amp; Data Science</p>
-        <div class="detail"><span>University</span><strong>Centurion University</strong></div>
-        <div class="detail"><span>Expected graduation</span><strong>2027</strong></div>
-        <div class="detail"><span>Focus</span><strong>AI &amp; data</strong></div>
+        <p>B.Tech · Computer Science Engineering (Data Science)</p>
+        <div class="detail"><span>University</span><strong>Centurion University of Technology and Management</strong></div>
+        <div class="detail"><span>Graduation</span><strong>2023–2027</strong></div>
+        <div class="detail"><span>CGPA</span><strong>8.40 / 10</strong></div>
       </aside>
     </div>
 
@@ -247,10 +256,10 @@
       <div class="wrap">
         <div class="section-heading">
           <h2>About me</h2>
-          <p>Curious by nature, practical in how I learn, and always looking for the next thing to build.</p>
+          <p>Building a strong foundation in software engineering, data science and practical problem-solving.</p>
         </div>
         <div class="about-copy">
-          <p>My academic background is in AI and Data Science, and I enjoy exploring how technology can solve real-world problems. I’ve worked on projects involving web development and AI concepts, and I’m continuing to strengthen my skills through hands-on learning. I’m open to opportunities where I can contribute, learn from a team and grow as a developer.</p>
+          <p>I have a solid foundation in the software development life cycle, from design and coding through testing and troubleshooting. Through hands-on projects, I’ve built web applications, REST APIs and database-driven tools. I bring analytical problem-solving skills and a collaborative approach to software engineering work.</p>
         </div>
       </div>
     </section>
@@ -259,14 +268,29 @@
       <div class="wrap">
         <div class="section-heading">
           <h2>Skills &amp; tools</h2>
-          <p>A mix of technologies from coursework, personal learning and project work.</p>
+          <p>Technologies and concepts from my coursework and hands-on projects.</p>
         </div>
-        <div class="skills">
-          <span class="skill">Python</span><span class="skill">SQL</span><span class="skill">Machine Learning</span>
-          <span class="skill">Data Analytics</span><span class="skill">Power BI</span><span class="skill">Tableau</span>
-          <span class="skill">Excel</span><span class="skill">HTML &amp; CSS</span><span class="skill">JavaScript</span>
-          <span class="skill">React</span><span class="skill">Node.js</span><span class="skill">MongoDB</span>
-          <span class="skill">Git &amp; GitHub</span>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3>Programming languages</h3>
+            <div class="skills"><span class="skill">Java</span><span class="skill">Python</span><span class="skill">JavaScript</span><span class="skill">TypeScript</span><span class="skill">SQL</span></div>
+          </div>
+          <div class="skill-group">
+            <h3>Web technologies</h3>
+            <div class="skills"><span class="skill">React</span><span class="skill">Node.js</span><span class="skill">Express.js</span><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">REST APIs</span></div>
+          </div>
+          <div class="skill-group">
+            <h3>Databases</h3>
+            <div class="skills"><span class="skill">MySQL</span><span class="skill">PostgreSQL</span><span class="skill">MongoDB</span></div>
+          </div>
+          <div class="skill-group">
+            <h3>Tools &amp; platforms</h3>
+            <div class="skills"><span class="skill">Git</span><span class="skill">GitHub</span><span class="skill">Docker</span><span class="skill">AWS</span><span class="skill">Linux</span></div>
+          </div>
+          <div class="skill-group">
+            <h3>Core concepts</h3>
+            <div class="skills"><span class="skill">Data Structures &amp; Algorithms</span><span class="skill">DBMS</span><span class="skill">OOPs</span><span class="skill">Operating Systems</span><span class="skill">SDLC</span></div>
+          </div>
         </div>
       </div>
     </section>
@@ -275,33 +299,33 @@
       <div class="wrap">
         <div class="section-heading">
           <h2>Selected projects</h2>
-          <p>Academic and personal explorations across web development, mobile apps and machine learning.</p>
+          <p>Selected web, machine-learning and software projects from my academic and personal work.</p>
         </div>
         <div class="project-grid">
           <article class="card">
-            <span class="project-type">Web · Team project</span>
-            <h3>AI-Powered Civic Issue Reporting Platform</h3>
-            <p>A platform concept for helping citizens report civic issues and supporting more organized issue tracking, built around a React frontend and an Express/MongoDB backend.</p>
-            <div class="tagrow"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span></div>
+            <span class="project-type">Web · E-consultation</span>
+            <h3>Sentiment Analysis of Comments through e-Consultation Module</h3>
+            <p>A full-stack application that analyzes sentiment in user comments, with a React frontend, Python backend, REST APIs and a results dashboard.</p>
+            <div class="tagrow"><span class="tag">React</span><span class="tag">Python</span><span class="tag">REST APIs</span><span class="tag">NLP</span></div>
+          </article>
+          <article class="card">
+            <span class="project-type">Machine learning</span>
+            <h3>Disease Prediction using Machine Learning</h3>
+            <p>A Python system that predicts likely diseases from user-entered symptoms. The work included data preprocessing, feature selection, and training and evaluating models.</p>
+            <div class="tagrow"><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">CNN</span></div>
+          </article>
+          <article class="card">
+            <span class="project-type">Web · Full stack</span>
+            <h3>AI Civic Issue Reporting Platform</h3>
+            <p>A full-stack platform for reporting civic issues such as potholes, garbage and water or power problems, with JWT authentication, image uploads, live status updates and an admin dashboard for managing reports and users.</p>
+            <div class="tagrow"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">Socket.IO</span><span class="tag">JWT</span></div>
             <a class="project-link" href="https://github.com/Laxmichandana-11/-AI-powered-civic-issue-reporting-platform" target="_blank" rel="noopener noreferrer">View repository ↗</a>
           </article>
           <article class="card">
-            <span class="project-type">Android · Academic project</span>
-            <h3>PropertyVal — Property Valuation App</h3>
-            <p>An Android application project exploring property valuation and investment insights, using Kotlin, Room database and Google Sheets integration.</p>
-            <div class="tagrow"><span class="tag">Kotlin</span><span class="tag">Android</span><span class="tag">Room</span><span class="tag">Google Sheets</span></div>
-          </article>
-          <article class="card">
-            <span class="project-type">Machine learning · Exploration</span>
-            <h3>Plant Disease Classification</h3>
-            <p>An exploration of image-based plant disease classification using a convolutional neural network.</p>
-            <div class="tagrow"><span class="tag">Python</span><span class="tag">CNN</span><span class="tag">Deep learning</span></div>
-          </article>
-          <article class="card">
-            <span class="project-type">NLP · Exploration</span>
-            <h3>Sentiment Analysis</h3>
-            <p>An exploration of natural language processing techniques for identifying sentiment and opinion patterns in text.</p>
-            <div class="tagrow"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Machine learning</span></div>
+            <span class="project-type">Software · Database</span>
+            <h3>Banking Management System</h3>
+            <p>A Java and MySQL application for managing accounts and transactions, including deposits and withdrawals, with a relational schema and optimized SQL queries.</p>
+            <div class="tagrow"><span class="tag">Java</span><span class="tag">MySQL</span><span class="tag">SQL</span></div>
           </article>
         </div>
       </div>
@@ -311,12 +335,20 @@
       <div class="wrap">
         <div class="section-heading">
           <h2>Education</h2>
-          <p>My academic background in Artificial Intelligence and Data Science.</p>
+          <p>Academic study in computer science, data science and mathematics.</p>
         </div>
         <div class="timeline">
           <article class="card">
-            <div><span class="timeline-label">Undergraduate degree</span><h3>B.Tech — Artificial Intelligence &amp; Data Science</h3></div>
-            <p>Centurion University · Expected 2027</p>
+            <div><span class="timeline-label">Bachelor’s degree · 2023–2027</span><h3>B.Tech, Computer Science Engineering (Data Science)</h3></div>
+            <p>Centurion University of Technology and Management<br>CGPA: 8.40 / 10</p>
+          </article>
+          <article class="card">
+            <div><span class="timeline-label">Intermediate · MPC · 2021–2023</span><h3>Sri Chaitanya Junior College</h3></div>
+            <p>M.R. Peta, Tuni<br>Score: 897 / 1000</p>
+          </article>
+          <article class="card">
+            <div><span class="timeline-label">SSC · 2020–2021</span><h3>Sri Satya Sai Vidya Vihar</h3></div>
+            <p>Annavaram<br>Score: 596 / 600</p>
           </article>
         </div>
       </div>
@@ -325,17 +357,27 @@
     <section id="certifications">
       <div class="wrap">
         <div class="section-heading">
-          <h2>Certifications &amp; courses</h2>
-          <p>Professional and foundational learning alongside my degree.</p>
+          <h2>Certifications</h2>
+          <p>Credentials and assessments listed on my resume.</p>
         </div>
         <div class="timeline">
           <article class="card">
-            <div><span class="timeline-label">Professional certificate</span><h3>IBM Data Analyst Professional Certificate</h3></div>
-            <p>Professional learning in data analytics.</p>
+            <div><span class="timeline-label">IBM</span><h3>Data Analyst Professional</h3></div>
+            <p>Professional certificate</p>
           </article>
           <article class="card">
-            <div><span class="timeline-label">Course</span><h3>Microsoft — Introduction to Generative AI</h3></div>
-            <p>Foundational learning in generative AI.</p>
+            <div><span class="timeline-label">Microsoft</span><h3>Introduction to Generative AI and Agents</h3></div>
+            <p>Certificate</p>
+          </article>
+          <article class="card">
+            <div><span class="timeline-label">Microsoft</span><h3>Plan and Prepare to Develop AI Solutions on Azure</h3></div>
+            <p>Certificate</p>
+          </article>
+          <article class="card">
+            <div><span class="timeline-label">Certification</span><h3>Anthropic AI</h3></div>
+          </article>
+          <article class="card">
+            <div><span class="timeline-label">Assessment</span><h3>TCS NQT 2026</h3></div>
           </article>
         </div>
       </div>
@@ -345,10 +387,10 @@
       <div class="wrap">
         <div class="section-heading">
           <h2>Let’s connect</h2>
-          <p>I’m interested in learning, collaborating and exploring opportunities in technology.</p>
+          <p>I’m open to software engineering opportunities and collaboration.</p>
         </div>
         <div class="card contact-card">
-          <p>Find me around the web.</p>
+          <p><a href="mailto:chandanayanamandra2611@gmail.com">chandanayanamandra2611@gmail.com</a></p>
           <div class="contact-links">
             <a href="https://github.com/Laxmichandana-11" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             <a href="https://www.linkedin.com/in/chandanayanamandra" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
