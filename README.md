@@ -8,11 +8,10 @@ Open `index.html` in any modern browser.
 
 ## Deploy with GitHub Pages
 
-The included workflow enables GitHub Pages and publishes the site whenever changes are pushed to `main`.
-
-1. Push to `main` or run the **Deploy portfolio to GitHub Pages** workflow manually.
-2. The workflow enables Pages, then publishes the site.
-3. Once the workflow completes, GitHub Pages will show the live URL in **Settings → Pages**.
+1. In the repository, open **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select the `main` branch and `/(root)` folder, then save.
+4. GitHub Pages will publish the site and show its URL in **Settings → Pages**. Future pushes to `main` will update the site.
 
 ## Before sharing
 
