@@ -175,6 +175,7 @@
     .timeline .card { display: grid; grid-template-columns: minmax(0, .8fr) 1.2fr; gap: 20px; align-items: baseline; }
     .timeline h3 { margin: 0; font-size: 1.2rem; }
     .timeline p { margin: 0; }
+    .timeline-label { display: block; margin-bottom: 5px; color: var(--accent); font-size: .7rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
     .contact-card { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
     .contact-card p { margin: 0; color: var(--muted); }
     .contact-links { display: flex; flex-wrap: wrap; gap: 18px; font-weight: 700; }
@@ -213,6 +214,7 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
@@ -223,7 +225,7 @@
       <div>
         <div class="eyebrow">AI &amp; Data Science · Student Developer</div>
         <h1>Hi, I’m <span>Lakshmi Chandana.</span></h1>
-        <p class="lead">I’m an 8th-semester B.Tech student interested in building practical technology through AI, data analytics and software development. I enjoy learning by making things that solve real problems.</p>
+        <p class="lead">I’m a B.Tech student in Artificial Intelligence and Data Science, interested in building practical technology through AI, data analytics and software development. I enjoy learning by making things that solve real problems.</p>
         <div class="actions">
           <a class="button primary" href="#projects">Selected work</a>
           <a class="button secondary" href="https://github.com/Laxmichandana-11" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
@@ -312,15 +314,15 @@
         </div>
         <div class="timeline">
           <article class="card">
-            <h3>B.Tech — Artificial Intelligence &amp; Data Science</h3>
+            <div><span class="timeline-label">Undergraduate degree</span><h3>B.Tech — Artificial Intelligence &amp; Data Science</h3></div>
             <p>Centurion University · Expected 2027</p>
           </article>
           <article class="card">
-            <h3>IBM Data Analyst Professional Certificate</h3>
+            <div><span class="timeline-label">Professional certificate</span><h3>IBM Data Analyst Professional Certificate</h3></div>
             <p>Professional learning in data analytics.</p>
           </article>
           <article class="card">
-            <h3>Microsoft — Introduction to Generative AI</h3>
+            <div><span class="timeline-label">Course</span><h3>Microsoft — Introduction to Generative AI</h3></div>
             <p>Foundational learning in generative AI.</p>
           </article>
         </div>
